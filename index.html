@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>拾光石 · Tumblelight HD</title>
+<style>
+:root{--ink:#39352e;--quiet:#756b5f;--gold:#916432;--line:#ded8cb;--soft:#eee9de;--base:#faf8f3;--serif:"Iowan Old Style","Songti SC","Noto Serif CJK SC",Georgia,serif;--sans:"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--base);font:14px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+button,a,input{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0;cursor:pointer}
+a{text-decoration:none}
+a:hover,button:hover{color:var(--gold)}
+:focus-visible{outline:2px solid #a07645;outline-offset:3px}
+[hidden]{display:none!important}h1,h2,p,figure{margin:0}
+header,footer,.folio{width:min(1140px,90%);margin:auto}
+header,nav,.wordmark,footer,.inline,.controls,.assetLinks,.paperline,.sheethead,.pair{display:flex;align-items:center}
+header,footer,.paperline,.sheethead{justify-content:space-between}
+header{min-height:88px;border-bottom:1px solid var(--line)}
+.mark{width:38px;height:48px;color:#906c38;flex-shrink:0}
+.wordmark{gap:13px;font:600 24px var(--serif);letter-spacing:.18em;white-space:nowrap}
+.wordmark small{font:12px Georgia,serif;letter-spacing:.21em;color:var(--quiet);display:block;margin:4px 0 0}
+nav{gap:32px;align-self:stretch}
+nav button{height:100%;border-bottom:2px solid transparent;letter-spacing:.1em;color:var(--quiet)}
+nav button[aria-pressed=true]{color:var(--ink);border-color:var(--gold)}
+sup{font:italic 12px Georgia,serif;color:var(--gold);margin-left:3px}
+.stage{max-width:916px;width:88%;margin:clamp(25px,4.5vh,62px) auto;display:grid;grid-template-columns:minmax(282px,354px) minmax(400px,1fr);align-items:center;gap:clamp(44px,7vw,108px)}
+.picture{position:relative;aspect-ratio:9/16;width:100%;display:block;background:#e4eae2;box-shadow:0 12px 32px #54422712,0 2px 5px #5442270a;overflow:hidden}
+.picture img,.picture video{position:absolute;inset:0;width:100%;height:100%;display:block}
+.picture img{z-index:1}.picture video,.picture img{pointer-events:none;object-fit:cover}
+.player{width:100%;max-width:min(41vh,354px);justify-self:center}
+.controls{margin-top:16px;gap:12px;color:#5b5145;font-size:12px}
+.controls button{display:flex;gap:4px;align-items:center;min-height:30px;white-space:nowrap}
+.controls svg{width:18px;height:18px;fill:currentColor}
+input{margin:0;min-width:32px;flex:1;accent-color:#997549;cursor:pointer}
+input[type=range]{height:24px;appearance:none;background:none}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,#a27946 var(--t),#ddd6ca var(--t))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;background:#a27946;width:9px;height:9px;transform:rotate(45deg);margin-top:-3.5px}
+.time{font:12px Georgia,serif;font-variant-numeric:tabular-nums;min-width:32px;color:var(--quiet)}
+.meta{padding:6px 0 20px}
+.kicker{font:12px Georgia,serif;color:var(--gold);letter-spacing:.2em;display:flex;align-items:center;gap:13px}
+.kicker:after{content:'';height:1px;width:54px;background:#b99b6a}
+.inline{gap:15px;align-items:baseline;flex-wrap:wrap;margin:16px 0 10px}
+h1{font:500 46px/1.35 var(--serif);letter-spacing:.09em}
+#en{color:var(--quiet);font:italic 24px/1.2 Georgia,serif;overflow-wrap:anywhere}
+#description{color:#635949;font:17px/1.9 var(--serif);min-height:3.8em;letter-spacing:.04em}
+.labels{display:flex;align-items:baseline;gap:10px;margin:24px 0 13px}
+.labels h2{font:600 16px var(--serif);letter-spacing:.12em}
+.labels small{color:var(--quiet);font-size:12px}
+.choices{display:grid;grid-template-columns:repeat(6,1fr);gap:10px 6px}
+.choices button{padding:7px 0;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;color:var(--quiet);border:1px solid transparent;font-size:12px;min-width:0}
+.choices button[aria-pressed=true]{border-color:#c9ac80;color:#725029;background:#f7f0e2}
+.thumb{display:block;width:34px;height:46px;filter:drop-shadow(2px 3px 3px #3b271122);transition:transform .2s}
+.choices button:hover .thumb{transform:translateY(-3px)}
+.thumb img{display:block;width:100%;height:100%}
+.details{margin-top:23px;border-top:1px solid var(--line);padding-top:17px}
+.pair{gap:14px;flex-wrap:wrap;line-height:1.9;color:var(--quiet);font-size:13px}
+.pair i{height:11px;width:1px;background:#d6cbb9}
+.pair button{text-decoration:underline;text-decoration-color:#c9bda6;text-underline-offset:4px}
+.assetLinks{gap:22px;margin-top:14px;flex-wrap:wrap}
+.assetLinks a{display:flex;align-items:center;gap:6px;font-size:13px;color:#704c24}
+.assetLinks a:hover{text-decoration:underline;text-underline-offset:4px}
+.assetLinks a:after{content:'↓';font:16px Georgia}
+footer{min-height:62px;font-size:12px;color:var(--quiet);border-top:1px solid var(--line);gap:20px;flex-wrap:wrap;padding:14px 0}
+footer button{font-size:12px;letter-spacing:.04em}
+.folio{margin:42px auto 56px}
+.sheethead{margin-bottom:26px;align-items:baseline;flex-wrap:wrap;gap:8px}
+.sheethead h2{font:500 32px var(--serif);letter-spacing:.14em}
+.sheethead p{color:var(--quiet);font-size:13px}
+#papers{display:grid;grid-template-columns:repeat(6,1fr);gap:32px 22px}
+.print{display:block;width:100%;aspect-ratio:941/1672;position:relative;box-shadow:0 6px 17px #5442270e;transition:transform .25s}
+.print:hover{transform:translateY(-4px)}
+.print img{display:block;width:100%;height:100%}
+.paperline{font:16px var(--serif);margin-top:12px;gap:4px}
+.paperline a{color:var(--quiet);font:17px Georgia;padding:0 4px}
+dialog{color:var(--ink);border:0;max-width:94vw;background:var(--base);padding:25px;box-shadow:0 20px 90px #2e1c181f}
+dialog::backdrop{background:rgba(37,32,27,.55);backdrop-filter:blur(5px)}
+#view{padding:15px 18px}
+#view img{display:block;max-width:78vw;width:min(45vh,480px);aspect-ratio:941/1672;background:var(--soft)}
+#view .paperline{margin:0 auto 12px}
+#view .paperline:last-child{margin:13px auto 1px;font:13px var(--sans)}
+#view .paperline a{font:13px var(--sans);color:var(--gold)}
+#permissions{width:460px;font-size:14px;padding:28px}
+#permissions p{margin-top:15px}
+#permissions a{text-underline-offset:3px;text-decoration:underline}
+.close{font-size:22px;line-height:1.2;min-width:32px}
+@media(min-width:851px) and (max-height:800px){header{min-height:70px}.stage{margin:25px auto}.player{max-width:min(39vh,314px)}.labels,.details{margin-top:13px}.meta{padding:0}.inline{margin:9px 0}.choices{gap:7px}.assetLinks{margin-top:10px}}
+@media(max-width:940px){.stage{gap:40px;grid-template-columns: minmax(255px,325px) 1fr;width:91%}#en{font-size:20px}h1{font-size:39px}#papers{grid-template-columns:repeat(5,1fr)}.assetLinks{gap:16px}}
+@media(max-width:780px){header{min-height:72px}.mark{width:27px;height:37px}.wordmark{font-size:20px;gap:9px}.wordmark small{font-size:9px;letter-spacing:.15em}nav{gap:22px;font-size:13px}.stage{display:flex;flex-direction:column;gap:8px;max-width:500px;margin:24px auto 35px}.player{max-width:min(35vh,310px)}.meta{width:100%;padding:10px 0 0}.kicker{font-size:11px}.controls{margin-top:8px;gap:9px}#description{font-size:16px;min-height:0}h1{font-size:32px}.inline{margin:8px 0}.labels{margin-top:16px}.choices{gap:6px 4px}#papers{grid-template-columns:repeat(3,1fr);gap:23px 14px}.paperline{font-size:14px}.folio{margin:28px auto}.sheethead h2{font-size:26px}.assetLinks{justify-content:space-between;gap:8px}footer{gap:5px;min-height:60px}}
+@media(max-width:410px){.mark{width:21px}.wordmark{font-size:18px}nav{gap:14px}.thumb{width:29px;height:40px}.pair{gap:9px}.assetLinks a{font-size:12px}.paperline{font-size:13px}#papers{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="wordmark"><svg class="mark" viewBox="0 0 44 54" fill="none" stroke="currentColor" aria-hidden="true"><g transform="rotate(21 22 27)"><path d="M12 8 22 4l10 4 6 12v14l-6 12-10 4-10-4-6-12V20Z"/><path d="m12 8 10 6 10-6-2 13 8-1-8 12 2 14-10-6-10 6 2-14-8 2 8-13Z M22 4v10l8 7v11l-8 8v10M6 20l8 1 8-7M14 21v11l8 8M38 34l-8-2" stroke-width=".75"/></g><path d="M36 2q0 8-6 8 6 0 6 8 0-8 6-8-6 0-6-8" fill="currentColor" stroke="none"/></svg><div>拾光石<small>TUMBLELIGHT</small></div></div>
+<nav aria-label="作品集"><button id="showGems" aria-pressed="true">宝石 <sup>12</sup></button><button id="showPapers" aria-pressed="false">纸样 <sup>30</sup></button></nav>
+</header>
+<main>
+<section class="stage" id="gems" aria-label="宝石放映">
+<div class="player">
+<button id="picture" class="picture" aria-label="播放或暂停"><img id="still" src="preview/gems/11.webp" alt="黄水晶落在春水白纸面上"><video id="motion" width="540" height="960" muted playsinline preload="metadata" disablepictureinpicture aria-hidden="true" tabindex="-1"></video></button>
+<div class="controls">
+<button id="toggle" aria-label="播放"><svg viewBox="0 0 20 20" aria-hidden="true"><path id="playIcon" d="M5 3 17 10 5 17Z"/></svg></button>
+<input id="seek" type="range" min="0" max="13.5" step="0.01" value="3.5" aria-label="动画进度" style="--t:25.93%">
+<span class="time" id="time">3.5 s</span>
+<button id="again"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 10a8 8 0 1 1 .6 6M4 4v6h6"/></svg>重看出场</button>
+</div>
+</div>
+<div class="meta">
+<div aria-live="polite"><div class="kicker" id="kicker"></div><div class="inline"><h1 id="zh">黄水晶</h1><span id="en">Citrine</span></div><p id="description"></p></div>
+<div class="labels"><h2>十二生辰石</h2><small>点一颗，看它滚进来</small></div>
+<div class="choices" id="choices"></div>
+<div class="details"><div class="pair"><span id="facets"></span><i></i><span id="style"></span><i></i><button id="pair"></button></div>
+<div class="assetLinks"><a id="blend" download>Blender 场景</a><a id="obj" download>OBJ 网格</a><a id="json" download>动作 JSON</a></div></div>
+</div>
+</section>
+<section id="folio" class="folio" hidden>
+<div class="sheethead"><h2>三十张素笺</h2><p>点开看原图　·　1882 × 3344 px　·　WebP</p></div>
+<div id="papers"></div>
+</section>
+</main>
+<footer><span>拾光石 Tumblelight　·　非商用分享</span><button id="rights">使用与署名　↗</button></footer>
+<dialog id="view"><div class="paperline"><span id="paperName"></span><button class="close" aria-label="关闭纸样">×</button></div><img id="paperArt" alt=""><div class="paperline"><button id="prev">← 上一张</button><a id="original" download>下载原图 ↓</a><button id="next">下一张 →</button></div></dialog>
+<dialog id="permissions"><div class="paperline"><strong>使用与署名</strong><button class="close" aria-label="关闭许可说明">×</button></div>
+<p>个人非商用时可以自由使用、改编。对外分享时，请保留作品名「拾光石 Tumblelight」、许可链接和已有来源信息，并说明做过的改动。</p>
+<p>模型、纸样、动画和预览图依照 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans" rel="noreferrer" target="_blank">CC BY-NC 4.0</a> 分享。程序代码另附非商用许可。两者均未授权商用。</p>
+<p><a href="docs.html#license" target="_blank" rel="noopener noreferrer">查看完整许可说明 ↗</a>　<a href="docs.html#readme" target="_blank" rel="noopener noreferrer">查看使用说明 ↗</a></p></dialog>
+<script src="source/collection.js"></script>
+<script src="source/gallery.js"></script>
+</body></html>

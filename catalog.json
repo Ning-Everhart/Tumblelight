@@ -1,0 +1,134 @@
+[
+  {
+    "id": "01",
+    "title": "01-Garnet",
+    "name": "Garnet",
+    "zh": "石榴石",
+    "style": "Tumble",
+    "paper": "frost-haze",
+    "softness": 5,
+    "vertices": 220,
+    "facets": 112
+  },
+  {
+    "id": "02",
+    "title": "02-Amethyst",
+    "name": "Amethyst",
+    "zh": "紫水晶",
+    "style": "Drowsy",
+    "paper": "almond-snow",
+    "softness": 40,
+    "vertices": 220,
+    "facets": 112
+  },
+  {
+    "id": "03",
+    "title": "03-Aquamarine",
+    "name": "Aquamarine",
+    "zh": "海蓝宝石",
+    "style": "Peek",
+    "paper": "spring-willow",
+    "softness": 50,
+    "vertices": 228,
+    "facets": 116
+  },
+  {
+    "id": "04",
+    "title": "04-Diamond",
+    "name": "Diamond",
+    "zh": "钻石",
+    "style": "Quickstep",
+    "paper": "blue-shoal",
+    "softness": 50,
+    "vertices": 122,
+    "facets": 240
+  },
+  {
+    "id": "05",
+    "title": "05-Emerald",
+    "name": "Emerald",
+    "zh": "祖母绿",
+    "style": "Peek",
+    "paper": "rose-folio",
+    "softness": 0,
+    "vertices": 146,
+    "facets": 253
+  },
+  {
+    "id": "06",
+    "title": "06-Moonstone",
+    "name": "Moonstone",
+    "zh": "月光石",
+    "style": "Drowsy",
+    "paper": "silver-moon",
+    "softness": 10,
+    "vertices": 114,
+    "facets": 224
+  },
+  {
+    "id": "07",
+    "title": "07-Ruby",
+    "name": "Ruby",
+    "zh": "红宝石",
+    "style": "Quickstep",
+    "paper": "lotus",
+    "softness": 10,
+    "vertices": 224,
+    "facets": 114
+  },
+  {
+    "id": "08",
+    "title": "08-Peridot",
+    "name": "Peridot",
+    "zh": "橄榄石",
+    "style": "Tumble",
+    "paper": "lily-of-the-valley",
+    "softness": 40,
+    "vertices": 300,
+    "facets": 152
+  },
+  {
+    "id": "09",
+    "title": "09-Sapphire",
+    "name": "Sapphire",
+    "zh": "蓝宝石",
+    "style": "Peek",
+    "paper": "osmanthus",
+    "softness": 5,
+    "vertices": 122,
+    "facets": 240
+  },
+  {
+    "id": "10",
+    "title": "10-Watermelon-Tourmaline",
+    "name": "Watermelon Tourmaline",
+    "zh": "西瓜碧玺",
+    "style": "Tumble",
+    "paper": "mother-of-pearl",
+    "softness": 80,
+    "vertices": 228,
+    "facets": 116
+  },
+  {
+    "id": "11",
+    "title": "11-Citrine",
+    "name": "Citrine",
+    "zh": "黄水晶",
+    "style": "Quickstep",
+    "paper": "spring-water",
+    "softness": 24,
+    "vertices": 128,
+    "facets": 252
+  },
+  {
+    "id": "12",
+    "title": "12-Tanzanite",
+    "name": "Tanzanite",
+    "zh": "坦桑石",
+    "style": "Drowsy",
+    "paper": "winter-holly",
+    "softness": 10,
+    "vertices": 204,
+    "facets": 104
+  }
+]
